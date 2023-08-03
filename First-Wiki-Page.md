@@ -39,6 +39,7 @@ Hmmm, this is not an embedded video O.o
 
 ## Heading 2
 
+<a href="https://www.youtube.com/watch?v=JiC6DbBoV4Y" target="_blank"> Will this open in a new tab?</a>
 [This is a video on Youtube](https://www.youtube.com/watch?v=JiC6DbBoV4Y)
 
 Will it work?
