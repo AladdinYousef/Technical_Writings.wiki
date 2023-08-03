@@ -6,7 +6,6 @@ Welcome to the Technical_Writings wiki!
 1. [Heading 3](#heading-3)
 
 
-
 # Heading 1
 
 |Test|Result|
@@ -31,9 +30,12 @@ Welp that is only an image that *LEADS* to the video, not embed it.
 Lets try this then:
 
 <div align="left">
-<a href="https://www.youtube.com/watch?v=JiC6DbBoV4Y">
+<a href="https://www.youtube.com/watch?v=JiC6DbBoV4Y" target="_blank"> 
 <img src="https://img.youtube.com/vi/JiC6DbBoV4Y/0.jpg">
 </a>
+
+Hmmm, this is not an embedded video O.o
+
 
 ## Heading 2
 
