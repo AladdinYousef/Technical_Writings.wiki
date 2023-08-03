@@ -22,6 +22,18 @@ Yes it does :D
 
 [alaa.mahmoud.yousef@gmail.com](mailto:alaa.mahmoud.yousef@gmail.com)
 
+This is a test for embedding videos
+
+[![Kool Image](https://img.youtube.com/vi/JiC6DbBoV4Y/0.jpg)](https://www.youtube.com/watch?v=JiC6DbBoV4Y)
+
+Welp that is only an image that *LEADS* to the video, not embed it.
+
+Lets try this then:
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=JiC6DbBoV4Y">
+<img src="https://img.youtube.com/vi/JiC6DbBoV4Y/0.jpg">
+</a>
 
 ## Heading 2
 
